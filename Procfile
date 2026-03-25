@@ -1,0 +1,1 @@
+worker: python copytrading_trader.py
